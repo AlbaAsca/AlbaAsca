@@ -11,8 +11,13 @@ Construyo pipelines de datos batch y en tiempo real, servicios Spring Boot y equ
 
 - 📈 **Datos y ML:** pipelines en AWS · streaming con Kafka y Kafka Streams · dbt + DuckDB · pandas · LightGBM · series temporales con validación honesta
 - 🤖 **IA:** RAG local, visión por computador (OpenCV), Stable Diffusion + ControlNet, Claude Code con subagentes
-- 🎓 **Certificación:** AWS Certified AI Practitioner · 📚 **Ahora:** AWS Cloud Practitioner (nov 2026)
+- 🎓 **Certificaciones:** AWS Certified Cloud Practitioner (nov 2026) · AWS Certified AI Practitioner (sep 2026)
 - 💬 **Pregúntame por:** pipelines de datos, Spring/WebFlux, trabajar con equipos de agentes
+
+<p>
+  <a href="https://www.credly.com/badges/6cd3264d-5d96-44cf-9305-476f31bb9a32/public_url"><img src="https://images.credly.com/size/120x120/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="100"></a>
+  <a href="https://www.credly.com/badges/c5bd220f-b46c-4e5c-b235-1b2b5e23d85f/public_url"><img src="https://images.credly.com/size/120x120/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="100"></a>
+</p>
 
 ## ✨ Proyectos destacados
 
