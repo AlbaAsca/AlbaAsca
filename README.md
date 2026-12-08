@@ -69,8 +69,8 @@ las estimaciones.
 
 #### 🔨 Trabajo reciente
 <!-- recent_work starts -->
-- **[aws-data-pipeline](https://github.com/AlbaAsca/aws-data-pipeline)** — [fix: prevent privilege escalation from the deploy role](https://github.com/AlbaAsca/aws-data-pipeline/commit/5540e8dd0c79692482a74a2f981fb45a9dec9488) · 2026-12-07
 - **[lakehouse-mcp](https://github.com/AlbaAsca/lakehouse-mcp)** — [Merge pull request #1 from AlbaAsca/release/0.1.0](https://github.com/AlbaAsca/lakehouse-mcp/commit/746048606c617a6d40d038dc85e207ec8972283e) · 2026-11-08
+- **[aws-data-pipeline](https://github.com/AlbaAsca/aws-data-pipeline)** — [fix: prevent privilege escalation from the deploy role](https://github.com/AlbaAsca/aws-data-pipeline/commit/5540e8dd0c79692482a74a2f981fb45a9dec9488) · 2026-12-07
 - **[geonavidad](https://github.com/AlbaAsca/geonavidad)** — [Conexión robusta: reintentos al enviar y reconexión con r…](https://github.com/AlbaAsca/geonavidad/commit/637ef299a046e593b5d7666ba07b02c5d949d448) · 2026-11-23
 - **[agent-board](https://github.com/AlbaAsca/agent-board)** — [docs: add operating and token lessons from lakehouse-mcp](https://github.com/AlbaAsca/agent-board/commit/d3b7fcff3aa3532ba01aae4073cd40989851eabb) · 2026-11-07
 - **[store-sales-forecasting](https://github.com/AlbaAsca/store-sales-forecasting)** — [fix: restore moving packets in hero banner](https://github.com/AlbaAsca/store-sales-forecasting/commit/06bb0a60ae074f09ea85e2edf924b656e7a0f8d2) · 2026-11-02
